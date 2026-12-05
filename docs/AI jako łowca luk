@@ -1,0 +1,89 @@
+R-01 Przeglądanie katalogu gier (Must)
+Jako klient chcę przeglądać katalog gier, aby znaleźć interesujący mnie tytuł.
+
+Zakładając, że w katalogu znajdują się gry na różne platformy
+Gdy klient wybiera platformę PlayStation
+Wtedy system wyświetla gry dostępne na tej platformie
+
+Wypisz 15 przypadków brzegowych i sytuacji błędnych, których kryteria nie obejmują.
+Dla każdego napisz jedno zdanie, dlaczego może się zdarzyć.
+Nie proponuj rozwiązań, tylko sytuacje.
+
+---
+
+Oto 15 przypadków brzegowych i sytuacji błędnych, których obecne kryteria nie obejmują:
+
+Brak gier na wybraną platformę. Na początku działalności albo po wycofaniu tytułów katalog dla danej platformy może być pusty.
+Gra wydana na kilka platform. Ten sam tytuł istnieje np. na PS5, Xboxa i PC, więc nie wiadomo, czy po filtrze ma się pojawić raz, czy jako kilka pozycji.
+Niejednoznaczne znaczenie „PlayStation”. Klient może mieć na myśli tylko PS5, a w katalogu są też gry na PS4, które działają na PS5 w ramach zgodności wstecznej.
+Gra z wszystkimi egzemplarzami wypożyczonymi. Kryterium mówi o grach „dostępnych”, a gra istnieje w katalogu, tylko chwilowo nie ma jej na półce.
+Gra-zapowiedź przed premierą. Tytuł dodany do katalogu na potrzeby listy oczekujących nie ma jeszcze żadnego egzemplarza.
+Gra wycofana lub z wyłączonymi serwerami. Tytuł zostaje w systemie ze względu na historię wypożyczeń, choć nie można go już wypożyczyć.
+Bardzo duża liczba wyników. Na PlayStation może być ponad tysiąc tytułów, a kryteria nie mówią nic o tym, jak je pokazać i w jakiej kolejności.
+Gra bez przypisanej platformy lub z błędnymi danymi. Pracownik może dodać tytuł z literówką, bez okładki albo z pustym polem platformy, bo dziś dane wpisuje się ręcznie i niejednolicie.
+Duplikaty tytułu w katalogu. Ta sama gra może figurować pod różnymi nazwami, np. „FIFA 24” i „EA FC 24”, co jest problemem znanym z obecnych arkuszy.
+Gra z kategorią PEGI wyższą niż wiek zalogowanego klienta. Niepełnoletni klient przegląda katalog, a kryteria nie mówią, czy powinien widzieć gry dla dorosłych.
+Klient niezalogowany. Katalog może przeglądać osoba bez konta, a kryteria nie określają, czy widzi to samo co zalogowany klient.
+Gry dostępne tylko w drugim punkcie wypożyczalni. Po otwarciu drugiej lokalizacji egzemplarz może istnieć, ale nie w punkcie, z którego klient chce skorzystać.
+Zmiana dostępności w trakcie przeglądania. Inny klient lub pracownik może wypożyczyć ostatni egzemplarz w chwili, gdy klient patrzy na listę, zwłaszcza w szczycie przy premierach.
+Gry wymagające dodatkowego sprzętu. Tytuły na PS VR2 lub z kamerą należą do platformy PlayStation, ale nie zadziałają u klienta bez akcesoriów.
+Brak odpowiedzi lub przekroczony czas ładowania katalogu. Przy awarii systemu lub dużym obciążeniu, np. w noc premiery, lista może się nie wczytać albo wczytać się tylko częściowo.
+
+
+---
+R-02 Rejestracja klienta (Must)
+Jako klient chcę utworzyć konto, aby korzystać z wypożyczalni internetowej.
+
+Zakładając, że klient podaje poprawne dane
+Gdy zatwierdza formularz rejestracji
+Wtedy system tworzy nowe konto klienta
+
+Wypisz 15 przypadków brzegowych i sytuacji błędnych, których kryteria nie obejmują.
+Dla każdego napisz jedno zdanie, dlaczego może się zdarzyć.
+Nie proponuj rozwiązań, tylko sytuacje.
+
+Niepoprawne dane w formularzu. Klient może się pomylić w adresie e-mail, numerze telefonu albo pominąć wymagane pole, a kryteria opisują tylko przypadek „poprawnych danych”.
+E-mail już zarejestrowany. Klient mógł wcześniej założyć konto i o tym zapomnieć, albo ktoś inny podał jego adres.
+Numer telefonu przypisany do innego konta. Rodzina często dzieli jeden numer, a zablokowany klient może próbować założyć nowe konto z tym samym telefonem.
+Ponowna rejestracja zablokowanego klienta. Osoba z zaległością lub historią niezwróconych gier może celowo założyć konto z innym mailem, żeby ominąć blokadę.
+Rejestracja osoby niepełnoletniej. Klientami są też nastolatki, które nie powinny mieć samodzielnego konta bez powiązania z rodzicem lub opiekunem.
+Nieprawdziwa data urodzenia. Dziecko może podać fałszywy wiek, żeby wypożyczać gry z wyższą kategorią PEGI.
+Niepotwierdzony adres e-mail. Klient może podać adres z literówką albo cudzy i nigdy nie kliknąć linku potwierdzającego.
+Brak akceptacji regulaminu lub zgody RODO. Klient może próbować zatwierdzić formularz bez zaznaczenia wymaganych zgód.
+Zbyt słabe hasło. Klienci często wybierają hasła typu „123456”, co ułatwia przejęcie konta i rezerwowanie gier na cudze dane.
+Podwójne zatwierdzenie formularza. Przy wolnym połączeniu klient może kliknąć „Zarejestruj” kilka razy, co może utworzyć kilka kont.
+Masowe rejestracje automatyczne. Boty mogą zakładać fałszywe konta, np. żeby wielokrotnie wykorzystać kod rabatowy dla nowych klientów.
+Klient, który ma już „konto” w starym systemie. Stali klienci istnieją w zeszytach i arkuszach, więc nowa rejestracja może zdublować ich historię, kaucje i zaległości.
+Rejestracja klienta firmowego. Szkoła lub firma potrzebuje danych do faktury i może nie pasować do formularza dla osoby prywatnej.
+Nietypowe znaki w danych. Polskie znaki, nazwiska dwuczłonowe, apostrofy czy zagraniczne numery telefonów studentów z Erasmusa mogą zostać błędnie odrzucone albo zapisane.
+Awaria w trakcie zakładania konta. System może przestać działać po zatwierdzeniu formularza, a klient nie będzie wiedział, czy konto powstało, ani czy dostał wiadomość potwierdzającą.
+
+---
+R-03 Rezerwacja gry (Must)
+Jako klient chcę zarezerwować dostępną grę, aby mieć pewność, że będę mógł ją wypożyczyć.
+
+Zakładając, że gra jest dostępna w wybranym terminie
+Gdy klient zatwierdza rezerwację
+Wtedy system zapisuje rezerwację i blokuje egzemplarz na ten termin
+
+Wypisz 15 przypadków brzegowych i sytuacji błędnych, których kryteria nie obejmują.
+Dla każdego napisz jedno zdanie, dlaczego może się zdarzyć.
+Nie proponuj rozwiązań, tylko sytuacje.
+
+
+Dwóch klientów rezerwuje ostatni egzemplarz w tej samej chwili. Przy premierach wiele osób próbuje zarezerwować tę samą grę jednocześnie, a dostępny jest tylko jeden egzemplarz.
+Gra niedostępna w wybranym terminie. Klient może wybrać termin, w którym wszystkie egzemplarze są już wypożyczone lub zarezerwowane, a kryteria opisują tylko przypadek dostępnej gry.
+Poprzedni klient nie zwraca gry na czas. Rezerwacja może dotyczyć egzemplarza, który miał wrócić przed terminem, ale nie wrócił.
+Klient nie odbiera rezerwacji. Klient może zapomnieć albo się rozmyślić, przez co egzemplarz stoi zablokowany, a inni klienci odchodzą z niczym.
+Termin w przeszłości lub zbyt odległy. Klient może wybrać wczorajszą datę albo termin za pół roku, gdy dostępności nie da się przewidzieć.
+Termin odbioru w dniu, gdy lokal jest zamknięty. Klient może wybrać niedzielę lub święto, kiedy wypożyczalnia nie działa.
+Klient zablokowany lub z zaległością. Osoba z nieuregulowaną karą może próbować zarezerwować kolejną grę.
+Przekroczony limit gier. Nowy klient może mieć prawo tylko do jednej gry naraz, a próbuje zarezerwować kilka.
+Gra z kategorią PEGI wyższą niż wiek klienta. Niepełnoletni klient może próbować zarezerwować grę przeznaczoną dla dorosłych.
+Rezerwacja konta PC z innym aktywnym wypożyczeniem. Konto zawiera kilka gier, więc zarezerwowanie jednej z nich koliduje z wypożyczeniem innej gry z tego samego konta.
+Egzemplarz okazuje się uszkodzony przed odbiorem. Pracownik może odkryć pękniętą płytę już po potwierdzeniu rezerwacji klientowi.
+Nieudana płatność przy rezerwacji z przedpłatą. Przy nowościach płatność może się nie powieść, a rezerwacja i tak może się utworzyć, albo odwrotnie.
+Podwójne zatwierdzenie rezerwacji. Przy wolnym połączeniu klient może kliknąć „Zarezerwuj” kilka razy i zablokować kilka egzemplarzy.
+Rezerwacja z kolizją z kolejką oczekujących. Gra może wrócić na półkę i zostać zarezerwowana przez nowego klienta z pominięciem osób, które czekały na liście.
+Brak potwierdzenia dla klienta. Rezerwacja może zapisać się w systemie, ale wiadomość potwierdzająca nie dotrze, więc klient nie wie, czy gra na niego czeka.
+
