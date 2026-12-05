@@ -57,3 +57,8 @@ Jako klient chcę otrzymywać przypomnienia o terminie zwrotu, aby uniknąć dod
 - Zakładając, że klient posiada aktywne wypożyczenie
 - Gdy zbliża się termin zwrotu
 - Wtedy system wysyła przypomnienie e-mail
+
+Wybrane:
+R-01 – Przeglądanie katalogu gier
+R-02 – Rejestracja klienta
+R-03 – Rezerwacja gry
